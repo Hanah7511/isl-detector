@@ -1,0 +1,17 @@
+# datasets
+isl_dataset/
+data/
+images/
+labels/
+
+# model outputs
+runs/
+*.pt
+
+# system files
+__pycache__/
+*.pyc
+.env
+
+# IDE
+.vscode/
